@@ -31,6 +31,10 @@ FAQ
 ===
 See the [FAQ](https://github.com/waalt/loqui/wiki/FAQ) page on the wiki.
 
+Roadmap
+===
+See the [Roadmap](https://github.com/waalt/loqui/wiki/Roadmap) page on the wiki.
+
 Acknowledgements
 ===
 We would like to thank:
