@@ -26,11 +26,143 @@ v0.2.5 is currently in the process of being tested, triaged, tested, patched, an
 
 ## Loqui IM - v0.2.4
 
-Milestone 4 will result in version v0.2.5 of Loqui IM. This is the current milestone. 
+Milestone 4 will result in version v0.2.4 of Loqui IM. This is the current milestone. 
 
-### What about the code for v0.2.5?
+### What about the code for v0.2.4?
 
 https://github.com/waalt/loqui/issues?milestone=4&state=closed
+
+#### New Features
+
+* TBU
+
+#### UI improvements
+
+* TBU
+
+#### Backend improvements
+
+* TBU
+
+----------
+
+## Loqui IM - v0.2.3
+
+Milestone 6 will result in version v0.2.3 of Loqui IM. This is the current milestone. 
+
+### What about the code for v0.2.3?
+
+https://github.com/waalt/loqui/issues?milestone=6&state=closed
+
+#### New Features
+
+* TBU
+
+#### UI improvements
+
+* TBU
+
+#### Backend improvements
+
+* TBU
+
+----------
+
+## Loqui IM - Alpha 1.4
+
+Milestone 5 will result in version Alpha 1.4 of Loqui IM. This is the current milestone. 
+
+### What about the code for Alpha 1.4?
+
+https://github.com/waalt/loqui/issues?milestone=5&state=closed
+
+#### New Features
+
+* TBU
+
+#### UI improvements
+
+* TBU
+
+#### Backend improvements
+
+* TBU
+
+----------
+
+## Loqui IM - Alpha 1.3
+
+Milestone 3 will result in version Alpha 1.3 of Loqui IM. This is the current milestone. 
+
+### What about the code for Alpha 1.3?
+
+https://github.com/waalt/loqui/issues?milestone=3&state=closed
+
+#### New Features
+
+* TBU
+
+#### UI improvements
+
+* TBU
+
+#### Backend improvements
+
+* TBU
+
+----------
+
+## Loqui IM - Alpha 1.4
+
+Milestone 5 will result in version Alpha 1.4 of Loqui IM. This is the current milestone. 
+
+### What about the code for Alpha 1.4?
+
+https://github.com/waalt/loqui/issues?milestone=4&state=closed
+
+#### New Features
+
+* TBU
+
+#### UI improvements
+
+* TBU
+
+#### Backend improvements
+
+* TBU
+
+----------
+
+## Loqui IM - Second public release [pa008x]
+
+Milestone 2 will result in Second public release [pa008x] of Loqui IM. This is the current milestone. 
+
+### What about the code for Second public release [pa008x]?
+
+https://github.com/waalt/loqui/issues?milestone=2&state=closed
+
+#### New Features
+
+* TBU
+
+#### UI improvements
+
+* TBU
+
+#### Backend improvements
+
+* TBU
+
+----------
+
+## Loqui IM - Second public release [pa008x]
+
+Milestone 2 will result in Second public release [pa008x] of Loqui IM. This is the current milestone. 
+
+### What about the code for Second public release [pa008x]?
+
+https://github.com/waalt/loqui/issues?milestone=2&state=closed
 
 #### New Features
 
