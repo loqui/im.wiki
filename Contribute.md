@@ -13,8 +13,8 @@ There are many ways to contribute, sending a Pull Request, testing the latest ch
 For more detail, you can read the [Basic git](https://github.com/loqui/im/wiki/Basic-git) guide.
 
 ## Localization
-1. Fork this project
-2. We need confirmation process here. :)
+We have set up a convenient localization platform in http://translate.loqui.im/.
+Please report a [new issue](https://github.com/loqui/im/issues/new) if you need your language to be added.
 
 ## Reporting an issue
 1. info...
