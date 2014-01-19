@@ -10,6 +10,8 @@ There are many ways to contribute, sending a Pull Request, testing the latest ch
 7. Explain as best as you can why and what are the changes in the Pull Request.
 8. Wait for an owners to know if it is good to be landed in **Loqui** or needs changes.
 
+For more detail, you can read the [Basic git](https://github.com/loqui/im/wiki/Basic-git) guide.
+
 ## Localization
 1. Fork this project
 2. We need confirmation process here. :)
@@ -23,4 +25,4 @@ There are many ways to contribute, sending a Pull Request, testing the latest ch
 * Write a review in the [Firefox Marketplace](https://marketplace.firefox.com/app/loqui).
 * Send us an email to support@loqui.im. :)
 
-If you have been submitted a Pull Request that needs attention and no owners have been commented it, ping us ([@aesedepece](https://github.com/aesedepece) or [@Gioyik](https://github.com/Gioyik)) and we will take a look the Pull Request as soon as possible.
+If you have submitted a Pull Request that needs attention and no owners have commented it, ping us ([@aesedepece](https://github.com/aesedepece) or [@Gioyik](https://github.com/Gioyik)) and we will take a look the Pull Request as soon as possible.
