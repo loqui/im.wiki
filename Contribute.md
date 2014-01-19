@@ -18,9 +18,9 @@ There are many ways to contribute, sending a Pull Request, testing the latest ch
 1. info...
 
 ## Spread your love
-* Follow [Waaltcom](https://twitter.com/waaltcom) Twitter account.
+* Follow [LoquiIM](https://twitter.com/loquiim) Twitter account.
 * Write an article about Loqui on your blog.
 * Write a review in the [Firefox Marketplace](https://marketplace.firefox.com/app/loqui).
-* Send us and email support@loqui.im. :)
+* Send us an email to support@loqui.im. :)
 
 If you have been submitted a Pull Request that needs attention and no owners have been commented it, ping us ([@aesedepece](https://github.com/aesedepece) or [@Gioyik](https://github.com/Gioyik)) and we will take a look the Pull Request as soon as possible.
