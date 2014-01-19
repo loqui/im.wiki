@@ -17,11 +17,11 @@ git clone git@github.com:USERNAME/im.git
 # Branching
 "Branching" a git repository means creating a separate instance of it for working on a specific feature or bug without interfering the work on other issues.
 
-For example, let's suppose you are decided to fix the Issue #666. You'll have to create a branch called "fix-for-issue-90" using the following command:
+For example, let's suppose you are decided to fix the Issue #666. You'll have to create a branch called ```fix-for-issue-90``` using the following command:
 ```bash
 git checkout -b fix-for-issue-666 dev
 ```
-This will create a new branch called "fix-for-issue-666" which will be based upon the "dev" branch and will switch to it so that you can start solving the issue. HAPPY CODING!
+This will create a new branch called ```fix-for-issue-666``` which will be based upon the ```dev``` branch and will switch to it so that you can start solving the issue. HAPPY CODING!
 
 # Commiting
 Once you think that you have solved the issue or a separate part of it, you are ready to commit the changes. You can run the following command to create a commit containing all the changes that solve the issue #666:
@@ -30,7 +30,7 @@ git commit -am "Fixes #666"
 ```
 
 # Pushing
-"Pushing" a branch means to upload all the commits to "origin" (the GitHub repository). You can push your "fix-for-issue-666" branch using the following command:
+"Pushing" a branch means to upload all the commits to the ```origin``` (the GitHub repository). You can push your ```fix-for-issue-666``` branch using the following command:
 ```bash
 git push -u origin fix-for-issue-666
 ```
