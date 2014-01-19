@@ -38,6 +38,7 @@ Milestone 9 will result in version v0.3.0 of Loqui IM. This milestone is current
 #### Improvements
 * New UI
 * Better double-check system
+* Better infinite-scroll
 
 #### Bug fixes
 *
