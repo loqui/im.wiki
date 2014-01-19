@@ -14,7 +14,7 @@ There are many ways to contribute, sending a Pull Request, testing the latest ch
 1. Fork this project
 2. We need confirmation process here. :)
 
-## Report and issue
+## Reporting an issue
 1. info...
 
 ## Spread your love
