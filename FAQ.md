@@ -1,3 +1,11 @@
+# Conversation colour codes
+* **Red background** : This indicates that the message is successfully sent. For providers that support it (WhatsApp for example), there can be ticks alongside the message.
+  * **Single tick (green)** : The message has been successfully pushed to server.
+  * **Double tick (green)** : The message has been successfully pushed to the target device.
+  * **Double tick (blue)** : The message has been read by the target.
+* **Yellow background** : This indicates that the message is being sent in the process. The duration of yellow background varies with the connection speed. It may be visible for very short time on fast connections, and for quite some time on slow connections. Sometimes, the message is sent but no ACK is received from the server causing the yellow background to persist for a fixed timeout. It may then turn in gray background with red border.
+* **Gray with red border around** : This indicates that the message failed to push to the server due to connection issues. Sometimes it may happen that the ACK received from the server is lost due to connection issues and the message though successfully sent, is perceived as failed to send. If you know some workarounds for this, please test your changes and submit a PR.
+
 # Setting up Google Hangouts accounts
 ## Login data
 * **Email address**: this is your Gmail address.
