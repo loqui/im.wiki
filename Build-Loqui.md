@@ -4,6 +4,7 @@
 * the latest version of [Firefox](//firefox.com)
 * the latest version of [Node.js](//nodejs.org)
 * the latest version of [Git](//git-scm.com/)
+* at least [Python 2.7](https://www.python.org/)
 
 ## Prepare Your System
 Before you can build the Application you need to prepare your system. 
