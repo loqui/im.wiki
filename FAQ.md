@@ -28,3 +28,13 @@ Loqui uses a technology called BOSH that protects your privacy by pushing all yo
 The mail you received should contain more information on how to allow your account to login through our BOSH gateway. If you still can't get to login, we can help you at support@loqui.im
 
 This also happens when a user has enabled 2-steps authentication and uses his regular password instead of a app-specific one. Please read previous section for instructions on how to solve it.
+
+# Providing logs with the WebIDE
+1. Connect your device via USB with your PC
+2. Open your Firefox-Browser
+3. Press `` SHIFT `` + `` F8 `` -> the WebIDE opens
+4. Choose your device on the right side in the drop down list
+5. Accept the connection request on your phone
+6. In the WebIDE choose loqui in the drop down list on the left side
+7. Then go to "Console" and wait until your problem occurs
+8. Copy the error displayed by the WebIDE
