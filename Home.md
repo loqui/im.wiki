@@ -3,39 +3,36 @@ LOQUI Instant Messenger
 Loqui Instant Messenger unifies all your chat accounts in just one FirefoxOS app
 https://loqui.im
 
- * Current version: v0.4.2b
- * Development version: [v0.4.3](https://github.com/loqui/im/tree/dev)
+ * Current version: v0.5.5a
+ * Development version: https://github.com/loqui/im/
 
 Providers support
 ===
 At the moment it supports accounts from:
  * WhatsApp
- * Google Hangouts
- * Nimbuzz
- * Nokia ovi
- * Microsoft Lync
- * Any other XMPP/Jabber provider in the world
+ * Any XMPP/Jabber provider with a BOSH/WebSocket connector
 
 How does it work? (It does!)
 ====
 It uses a great javascript library for performing XMPP communication which is called "Strophe.js".
-Strophe is capable of connecting to any XMPP server listening trough BOSH (Bidirectional-streams Over Synchronous HTTP).
-
-We may change soon the connection protocol for WebSockets + SimplePUSH in order to save battery when multiple accounts are set up.
+Strophe is capable of connecting to any XMPP server listening trough BOSH (Bidirectional-streams Over Synchronous HTTP) or WebSockets.
 
 In longer term, connections should be made through javascript TCPSockets API, avoiding the need for BOSH or WebSockets servers and thus improving performance and reliability.
 
+Reporting Bugs
+===
+See the [Reporting Bugs](https://github.com/loqui/im/wiki/Reporting Bugs) page on the wiki.
 Contribute
 ===
-See the [Contribute](https://github.com/waalt/loqui/wiki/Contribute) page on the wiki.
+See the [Contribute](https://github.com/loqui/im/wiki/Contribute) page on the wiki.
 
 FAQ
 ===
-See the [FAQ](https://github.com/waalt/loqui/wiki/FAQ) page on the wiki.
+See the [FAQ](https://github.com/loqui/im/wiki/FAQ) page on the wiki.
 
 Roadmap
 ===
-See the [Roadmap](https://github.com/waalt/loqui/wiki/Roadmap) page on the wiki.
+See the [Roadmap](https://github.com/loqui/im/wiki/Roadmap) page on the wiki.
 
 Acknowledgements
 ===
