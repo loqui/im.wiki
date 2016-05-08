@@ -1,5 +1,7 @@
 Reporting Bugs
 =====
+Please make sure you are running the latest version of LoquiIM (unfortunately, the automatic updates are not working on all phones) - you can find the version in the "Info" tab on the Loqui Settings page (and it is also displayed on the splash screen when starting the app).
+
 LoquiIM is able to write detailed debug logs that greatly help in analysing any issues.
 
 To enable debug logs, go to the Loqui Settings page (from the accounts side panel) and first enable "**Developer mode**". In the "Developer" settings tab you can then enable both "**Debug mode**" and "**Write Log Files**". This will now create debug logs in `/loqui/logs` on your device.
