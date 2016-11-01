@@ -1,9 +1,9 @@
 LOQUI Instant Messenger
 =====
-Loqui Instant Messenger unifies all your chat accounts in just one FirefoxOS app
+Loqui Instant Messenger unifies all your chat accounts in just one FirefoxOS and Ubuntu Touch app
 https://loqui.im
 
- * Current version: v0.5.5a
+ * Current version: v0.5.10
  * Development version: https://github.com/loqui/im/
 
 Providers support
