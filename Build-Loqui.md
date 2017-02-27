@@ -34,3 +34,6 @@ Now you can finally create a build by running `grunt` and the grunt task runner 
 
 ## Flash Your Build
 If you want to use the build you just created, you need to flash it to your device. For that you need to open up your Firefox. If you press Shift + F8 the Web IDE should open up and you will be able to add the loqui_source_folder/dist/firefoxos as a new packaged app. Then just install it by connecting your device and hitting the install button.
+
+## Ubuntu Touch
+After grunt command extract the *ubuntutouch.zip file in the /packages folder, make the whole extracted directory executable by running `sudo chmod -R 755 *ubuntutouch`, move to that directory and run `click build .` from there. Install the created click package on your Ubuntu Touch device (e.g. by using the UT tweaker tool from the OpenStore).
