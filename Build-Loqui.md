@@ -2,7 +2,7 @@
 
 ## What you need
 * the latest version of [Firefox](//firefox.com)
-* the version 6 of [Node.js](//nodejs.org)
+* the latest version of [Node.js](//nodejs.org)
 * the latest version of [Git](//git-scm.com/)
 * at least [Python 2.7](https://www.python.org/)
 
